@@ -2,7 +2,6 @@ import { Injectable, NotFoundException } from "@nestjs/common";
 import { Blog, BlogDocument } from "../domain/dto/blog-entity.js";
 import { InjectModel } from "@nestjs/mongoose";
 import type { BlogModelType } from "../domain/dto/blog-entity.js";
-import { BlogViewDto } from "../api/view-dto/blogs-view.dto.js";
 
 @Injectable()
 export class BlogsRepository {
@@ -24,9 +23,4 @@ export class BlogsRepository {
             throw new NotFoundException('Blog not exist');
         }
     }
-
-
-
-
-
 }

@@ -98,5 +98,4 @@ export class BlogsQueryRepository {
       size: query.pageSize,
     });
   }
-
 }
